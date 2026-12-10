@@ -1,0 +1,36 @@
+/**
+ * 网站配置（由 new-site.mjs 生成，可随时手动调整）
+ */
+
+import { SiteConfig } from '@/types/article';
+
+export const siteConfig: SiteConfig = {
+  name: 'The Dallys',
+
+  description: 'E-reader comparisons, reading guides and ebook deal round-ups from The Dallys.',
+
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://thedallys.co.uk',
+
+  contactEmail: 'contact@example.com',
+
+  categories: [
+    {
+      id: 'category-1',
+      name: 'E-Reader Reviews',
+      slug: 'ereader-reviews',
+      description: 'E-Reader Reviews articles and buying advice',
+    },
+    {
+      id: 'category-2',
+      name: 'Reading Guides',
+      slug: 'reading-guides',
+      description: 'Reading Guides articles and buying advice',
+    },
+    {
+      id: 'category-3',
+      name: 'Ebook Deals & Subscriptions',
+      slug: 'ebook-deals',
+      description: 'Ebook Deals & Subscriptions articles and buying advice',
+    },
+  ],
+};
