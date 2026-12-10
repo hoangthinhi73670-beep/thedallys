@@ -32,5 +32,27 @@
       "audiobook deals guide",
       "ebook price tracking"
     ]
+  },
+  {
+    "slug": "audiobook-reviews",
+    "name": "Audiobook Reviews",
+    "keywords": [
+      "best audiobook narrators",
+      "audiobook app comparison",
+      "audiobook subscription review",
+      "best audiobooks this year",
+      "audiobook vs ebook"
+    ]
+  },
+  {
+    "slug": "reading-lists",
+    "name": "Reading Lists",
+    "keywords": [
+      "books to read this year",
+      "reading list by genre",
+      "best books guide",
+      "new releases to read",
+      "classic books list"
+    ]
   }
 ]

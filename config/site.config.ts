@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'ebook-deals',
       description: 'Ebook Deals & Subscriptions articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Audiobook Reviews',
+      slug: 'audiobook-reviews',
+      description: 'Audiobook Reviews articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Reading Lists',
+      slug: 'reading-lists',
+      description: 'Reading Lists articles and buying advice',
+    },
   ],
 };
 
