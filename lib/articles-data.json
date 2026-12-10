@@ -1,36 +1,40 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "kindle-vs-kobo-2026",
+    "title": "Kindle vs Kobo in 2026: The Honest Comparison",
+    "date": "2026-12-08",
+    "category": "ereader-reviews",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "kindle",
+      "kobo",
+      "ereader",
+      "comparison"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "The Dallys Review Desk",
+    "featuredImage": "https://images.unsplash.com/photo-1610731826702-6ded935d39a2?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxraW5kbGUlMjBlJTIwcmVhZGVyfGVufDB8MHx8fDE3OTY5MTc0MTF8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The two e-reader ecosystems compared on hardware, store prices, library borrowing and the lock-in question that should decide it for most readers.",
+    "content": "# Kindle vs Kobo in 2026: The Honest Comparison\n\nThe e-reader war settled into two viable ecosystems years ago — and the right choice depends less on hardware (both are excellent) than on where your books come from.\n\n## Hardware: Close Enough to Not Matter\n\n| Factor | Kindle (Paperwhite tier) | Kobo (Clara/Libra tier) |\n|---|---|---|\n| Screen | 300ppi, warm light | 300ppi, warm light |\n| Waterproof | Yes | Yes |\n| Build | Excellent | Excellent |\n| Ergonomics | Buttons on higher models | Buttons on higher models |\n| File support | Kindle formats + EPUB (converted) | **EPUB native** — the open format |\n\nBoth do the one job — reading in any light without eye strain — at an indistinguishable level. The decision lives elsewhere.\n\n## The Ecosystem: The Actual Decision\n\n**Amazon's advantages:**\n- The deepest ebook catalogue and the most aggressive pricing\n- Kindle Unlimited — if you read genre fiction in volume, the maths can genuinely work\n- Whispersync with Audible narration\n\n**Kobo's advantages:**\n- **OverDrive integration built in** — borrow library books straight from the device. For library users, this alone is the argument\n- Native EPUB support: buy from anywhere, borrow from anywhere, keep files forever\n- No retailer pressure to live inside one store\n\n## The Lock-In Question\n\nAsk yourself honestly: **do you want to own your library, or subscribe to it?**\n\nKindle purchases live in Amazon's world — manageable, exportable-ish, but theirs. Kobo's EPUB world reads like the open web: your files on your terms, playable on any future device. Neither is wrong; they're different philosophies with different failure modes.\n\n## The Cheap Truth\n\n- **Library borrower:** Kobo, for OverDrive alone\n- **Genre-fiction volume reader:** Kindle, for Unlimited alone\n- **Buyer of books you re-read:** either — but Kobo's open formats age better\n- **Already deep in one ecosystem:** stay. The switching cost exceeds the differences\n\n## The Upgrade Advice\n\nWhatever you choose, buy the mid-tier (Paperweight-class / Clara-class) — the base models lack warm light and waterproofing, and the flagships mostly add bigger screens. The £90–150 band has been the value sweet spot for three years running.\n\nThe best e-reader is the one matched to your book supply. Choose your supply chain, and the device picks itself.\n\n---\n\n*Cover photo: Photo by @felirbe on Unsplash*",
+    "rating": 4.5,
+    "price": "from £89",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "kindle-unlimited-worth-it",
+    "title": "Kindle Unlimited: Who It's Actually Worth It For",
+    "date": "2026-12-09",
+    "category": "ebook-deals",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "kindle unlimited",
+      "subscription",
+      "ebooks",
+      "review"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "The Dallys Review Desk",
+    "featuredImage": "https://images.unsplash.com/photo-1611328857214-a5aae689f21a?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxraW5kbGUlMjBlJTIwcmVhZGVyfGVufDB8MHx8fDE3OTY5MTc0MTF8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The subscription math for Kindle Unlimited, done honestly: the break-even reading speed, the genres where it shines, and the readers who should keep their money.",
+    "content": "# Kindle Unlimited: Who It's Actually Worth It For\n\nSubscription reading maths is brutal: either you're far enough past break-even that the fee is invisible, or you're paying rent on a habit you don't have. Here's the honest calculation.\n\n## The Break-Even\n\nKindle Unlimited costs roughly £9.49/month. The KU catalogue pays authors per page read — which means it's stocked with exactly the books that strategy favours:\n\n| Genre | KU strength |\n|---|---|\n| Romance (especially series) | Enormous — the heart of the catalogue |\n| Thrillers / mysteries | Very strong |\n| LitRPG / fantasy series | Strong |\n| Self-published non-fiction | Mixed |\n| Bestsellers / big-publisher titles | Weak — mostly *not* included |\n\n**Break-even reading speed:** at a typical £4.99 ebook price, the subscription pays for itself at ~2 full-price-equivalent books a month. Romance readers burning through four series instalments monthly clear it by week two. Someone reading one serious non-fiction book a month never gets there.\n\n## The Reader It's Made For\n\nSeries-first genre readers. If your reading life is \"book 7 of an ongoing romantic fantasy saga,\" KU is effectively all-you-can-eat at exactly your buffet. The authors you love get paid per page, the back-catalogue is bottomless, and £9.49 disappears into a £40 habit's shadow.\n\n## The Reader It Fleeces\n\nThe aspirational reader — subscription bought during an optimistic week, three books a year actually read. Also: readers of big-publisher titles, who'll find most of their wishlist carries the \"not included\" flag and the fee just sits there.\n\n## The Tactics That Flip the Maths\n\n- **Serialise it:** subscribe in reading months, cancel in dry months — the pause/resume dance takes 90 seconds and saves the slow months\n- **Check before assuming:** the catalogue is searchable without subscribing — verify your actual authors are in before paying anything\n- **Stack with library borrowing:** for many readers, the free library route (via Kobo/OverDrive or the Libby app) covers 70% of what KU offers at £0\n\n## The Verdict\n\nGenre-volume reader: yes, unambiguously. Casual or bestseller-led reader: the library plus occasional purchases beats it comfortably. And if you can't name your last three read books from memory, no subscription fixes that — the £9.49 isn't the bottleneck.\n\n---\n\n*Cover photo: Photo by @felirbe on Unsplash*",
+    "rating": 4.2,
+    "price": "£9.49/mo",
     "pinned": false
   }
 ]
