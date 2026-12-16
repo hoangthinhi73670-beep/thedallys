@@ -7,7 +7,7 @@ author: "The Dallys Review Desk"
 date: "2026-12-06"
 tags: ["reading speed", "technique", "guide"]
 rating: 4.1
-featuredImage: "https://images.unsplash.com/photo-1553729784-e91953dec042?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxyZWFkaW5nJTIwYm9vayUyMGhvbWV8ZW58MHwwfHx8MTc5NjkxODk3MXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/reading-guides/seed_d922052800.jpg"
 ---
 
 # Reading Speed: What's Actually Trainable

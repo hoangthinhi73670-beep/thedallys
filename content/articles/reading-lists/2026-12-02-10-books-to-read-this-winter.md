@@ -6,7 +6,7 @@ category: "reading-lists"
 author: "The Dallys Review Desk"
 date: "2026-12-02"
 tags: ["books", "winter", "reading list"]
-featuredImage: "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxib29rcyUyMHN0YWNrJTIwcmVhZGluZ3xlbnwwfDB8fHwxNzk2OTIxOTIxfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/reading-lists/seed_ab40ceb437.jpg"
 ---
 
 # 10 Books to Read This Winter

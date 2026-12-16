@@ -6,7 +6,7 @@ category: "ebook-deals"
 author: "The Dallys Review Desk"
 date: "2026-12-05"
 tags: ["ebooks", "deals", "saving", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxyZWFkaW5nJTIwYm9vayUyMGhvbWV8ZW58MHwwfHx8MTc5NjkxODk3MXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/ebook-deals/seed_4452ae0558.jpg"
 ---
 
 # Ebook Deals: How to Actually Pay Less for Books

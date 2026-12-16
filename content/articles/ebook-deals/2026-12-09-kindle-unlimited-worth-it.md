@@ -8,7 +8,7 @@ date: "2026-12-09"
 tags: ["kindle unlimited", "subscription", "ebooks", "review"]
 rating: 4.2
 price: "£9.49/mo"
-featuredImage: "https://images.unsplash.com/photo-1611328857214-a5aae689f21a?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxraW5kbGUlMjBlJTIwcmVhZGVyfGVufDB8MHx8fDE3OTY5MTc0MTF8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/ebook-deals/seed_8d09c8f3d6.jpg"
 ---
 
 # Kindle Unlimited: Who It's Actually Worth It For
