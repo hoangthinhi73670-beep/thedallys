@@ -1,58 +1,65 @@
-[
-  {
-    "slug": "ereader-reviews",
-    "name": "E-Reader Reviews",
-    "keywords": [
-      "kindle vs kobo",
-      "best ereader 2026",
-      "kindle paperwhite review",
-      "e ink tablet comparison",
-      "budget ereader review",
-      "ereader for pdf"
-    ]
-  },
-  {
-    "slug": "reading-guides",
-    "name": "Reading Guides",
-    "keywords": [
-      "how to read more books",
-      "ebook vs paperbook",
-      "reading habit guide",
-      "best book genres to try",
-      "reading faster myths"
-    ]
-  },
-  {
-    "slug": "ebook-deals",
-    "name": "Ebook Deals & Subscriptions",
-    "keywords": [
-      "kindle unlimited review",
-      "ebook subscription comparison",
-      "free ebooks guide",
-      "audiobook deals guide",
-      "ebook price tracking"
-    ]
-  },
-  {
-    "slug": "audiobook-reviews",
-    "name": "Audiobook Reviews",
-    "keywords": [
-      "best audiobook narrators",
-      "audiobook app comparison",
-      "audiobook subscription review",
-      "best audiobooks this year",
-      "audiobook vs ebook"
-    ]
-  },
-  {
-    "slug": "reading-lists",
-    "name": "Reading Lists",
-    "keywords": [
-      "books to read this year",
-      "reading list by genre",
-      "best books guide",
-      "new releases to read",
-      "classic books list"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "e-readers and digital reading",
+  "rss_sources": [
+    "https://goodereader.com/feed/",
+    "https://bookriot.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "ereader-reviews",
+      "name": "E-Reader Reviews",
+      "keywords": [
+        "ereader honest review",
+        "kindle alternatives review",
+        "best budget ereader",
+        "ereader worth the money",
+        "screen comparison review"
+      ]
+    },
+    {
+      "slug": "best-ereader-picks",
+      "name": "Best Reader Picks",
+      "keywords": [
+        "best ereader for the money",
+        "best kindle alternative",
+        "best ereader for comics",
+        "best value ereader picks",
+        "best ereader for students"
+      ]
+    },
+    {
+      "slug": "book-comparisons",
+      "name": "Book Comparisons",
+      "keywords": [
+        "kindle vs kobo comparison",
+        "ebook vs physical book",
+        "audiobook vs ebook comparison",
+        "subscription vs buying books",
+        "edition comparison guide"
+      ]
+    },
+    {
+      "slug": "reading-guides",
+      "name": "Reading Guides",
+      "keywords": [
+        "reading habit guide",
+        "how to read more guide",
+        "speed reading worth it",
+        "reading device setup guide",
+        "digital library guide"
+      ]
+    },
+    {
+      "slug": "audiobook-reviews",
+      "name": "Audiobook Reviews",
+      "keywords": [
+        "audiobook service review",
+        "audible alternative review",
+        "best audiobook app",
+        "audiobook subscription comparison",
+        "audiobook player review"
+      ]
+    }
+  ]
+}

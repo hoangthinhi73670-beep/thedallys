@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["ereader","review","comparison"],
-    guides: ["reading","guide","ebook"],
+    destinations: ["ereader-review","comparison","audiobook","best-ereader"],
+    guides: ["guide","reading"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Read More, Spend Less',
-    heroFallbackDescription: 'E-reader reviews, reading guides and ebook deals.',
-    heroCtaText: 'Read More',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from The Dallys.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Chapter One',
-    featuredTitle: 'Featured Reads',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Compared',
-    destinationsTitle: 'E-Reader Reviews',
-    destinationsSubtitle: 'Kindle, Kobo and e-ink, side by side',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Best Reader Picks tested side by side, priced honestly',
 
-    guidesEyebrow: 'Read',
-    guidesTitle: 'Reading Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Reading Posts',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Turning The Page',
-    emptyStateDescription: 'New reading guides are at the press.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'The Weekly Chapter',
-    newsletterDescription: 'Reading tips and ebook deals, weekly',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };
